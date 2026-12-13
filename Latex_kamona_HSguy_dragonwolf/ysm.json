@@ -1,0 +1,26 @@
+{
+  "spec": 2,
+  "metadata": {
+    "name": "Latex Kamona HSguy Dragonwolf"
+  },
+  "properties": {
+    "height_scale": 1,
+    "width_scale": 1,
+    "free": true
+  },
+  "files": {
+    "player": {
+      "model": {
+        "main": "models/main.json",
+        "arm": "models/arm.json"
+      },
+      "animation": {
+        "main": "animations/main.animation.json"
+      },
+      "texture": [
+        "textures/texture1.png",
+        "textures/texture2.png"
+      ]
+    }
+  }
+}
