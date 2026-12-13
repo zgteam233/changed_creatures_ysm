@@ -1,2 +1,12 @@
 # HSguy_ysm
 a yes steve model of huiyao
+
+## WARNING
+this pack have some content may not suit for everyone.
+
+## License and Copyright
+model belongs to [Changed_Creatures](https://github.com/EyroIceDragon/Changed_Creatures) project, with CC BY-NC-ND 4.0.
+
+animation belongs to this project, with CC BY-NC-ND 4.0.
+
+copyright [FurryHuiYao](https://github.com/FurryHuiYao)
