@@ -508,14 +508,14 @@
         },
         "LeftLowerLeg": {
           "rotation": [
-            "8+14*math.max(0,-math.sin(q.anim_time*360))",
+            "8+6*math.max(0,-math.sin(q.anim_time*360))",
             "0",
             "0"
           ]
         },
         "RightLowerLeg": {
           "rotation": [
-            "8+14*math.max(0,math.sin(q.anim_time*360))",
+            "8+6*math.max(0,math.sin(q.anim_time*360))",
             "0",
             "0"
           ]
@@ -707,14 +707,14 @@
         },
         "LeftLowerLeg": {
           "rotation": [
-            "6+20*math.max(0,-math.sin(q.anim_time*540))",
+            "10+6*math.max(0,-math.sin(q.anim_time*540))",
             "0",
             "0"
           ]
         },
         "RightLowerLeg": {
           "rotation": [
-            "6+20*math.max(0,math.sin(q.anim_time*540))",
+            "10+6*math.max(0,math.sin(q.anim_time*540))",
             "0",
             "0"
           ]
