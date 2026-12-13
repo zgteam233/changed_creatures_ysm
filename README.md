@@ -1,5 +1,5 @@
 # changed_creatures_ysm
-a yes steve model of huiyao
+a set of yes steam model (ysm) of changed creatures
 
 ## WARNING
 this pack have some content may not suit for everyone.
